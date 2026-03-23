@@ -1,0 +1,23 @@
+# Ignore Google API Credentials and Tokens
+backend/credentials.json
+backend/credentials.json.json
+backend/token.json
+
+# Ignore Python specific folders and files
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+.venv/
+
+# Ignore ML Model files (Large files)
+backend/*.pkl
+backend/SMSSpamCollection
+
+# Ignore Node.js / React specifics
+frontend/node_modules/
+frontend/dist/
+.DS_Store
